@@ -9,8 +9,8 @@ var height = window.innerWidth
 
 var player = {
     color: "red"
-    x: width / 4,
-    y: height - 50,
+    velX: width / 4,
+    velY: height - 50,
     width: 10,
     height: 10,
     speed: 5,
@@ -63,7 +63,7 @@ canvas.height = height;
 
     setTimeout (update, 1000 / 60)
 }());
-    
+
 document.onkeydown = document.onkeyup = function(e) {
   keys[e.keyCode] = e.type === "keydown";
 };
