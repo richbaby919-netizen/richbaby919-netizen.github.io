@@ -9,8 +9,8 @@ var height = window.innerWidth
 
 var player = {
     color: "red"
-    velX: width / 4,
-    velY: height - 50,
+    x: width / 4,
+    y: height - 50,
     width: 10,
     height: 10,
     speed: 5,
